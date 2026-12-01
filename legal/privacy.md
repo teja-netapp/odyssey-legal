@@ -51,4 +51,4 @@ We'll update this page and the date above if this policy changes. Significant ch
 
 ## Contact
 
-[your support email]
+[my.odyssey.support@gmail.com](mailto:my.odyssey.support@gmail.com)

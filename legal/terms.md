@@ -20,4 +20,4 @@ By creating an Odyssey account you agree to these terms.
 10. **Ending your account.** You can delete your account any time in Settings. We may close accounts that break these terms.
 11. **Changes.** We'll update these terms and the date above when they change; continuing to use Odyssey means you accept the update.
 
-Questions: [your support email]
+Questions: [my.odyssey.support@gmail.com](mailto:my.odyssey.support@gmail.com)
